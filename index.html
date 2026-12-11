@@ -115,6 +115,7 @@ p { margin: 0; }
 .media img, .media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .media.duo { display: flex; align-items: center; justify-content: center; gap: 5%; }
 .media.duo .fallback { position: absolute; }
+.media.duo:has(img) .fallback { display: none; }
 .media.duo img {
   position: relative; inset: auto; width: auto; height: 86%; object-fit: contain;
   border-radius: 8px; box-shadow: 0 10px 24px rgba(0, 0, 0, .45);
